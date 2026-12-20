@@ -19,29 +19,10 @@
 
 <p align="center">
   <a href="https://esterhq.com/">Explore Ester</a> &nbsp; · &nbsp;
-  <a href="#generated-with-ester">Generation</a> &nbsp; · &nbsp;
   <a href="#made-with-ester">Films</a> &nbsp; · &nbsp;
   <a href="#from-footage-to-final-cut">Workflow</a> &nbsp; · &nbsp;
   <a href="#mac-requirements">Requirements</a>
 </p>
-
-## Generated with Ester
-
-[![Play Amber Drift. A luminous golden jellyfish rises through dark water.](media/amber-drift.webp)](https://esterhq.com/media/amber-drift.mp4)
-
-**[▶ Amber Drift](https://esterhq.com/media/amber-drift.mp4)** &nbsp; 00:05 · Silent
-
-Ester generated this clip locally in **46 seconds** from a single text prompt.
-
-| This run | Details |
-| --- | --- |
-| Model | FastWan 2.2 TI2V 5B (Q8) |
-| Hardware | MacBook Pro · Apple M5 Pro · 18-core CPU · 20-core GPU · 24 GB unified memory |
-| Output | 768 × 432 · 16 fps |
-
-**Prompt**
-
-> Underwater wildlife documentary. A single luminous amber jellyfish swims upward through deep midnight blue water. Its translucent bell contracts and opens in strong rhythmic pulses, propelling it diagonally toward the upper right. Long delicate golden tentacles stream behind and curl in the current. Tiny suspended particles drift past. Sunbeams from above catch the rippled edges of the bell. Medium close-up, side view, graceful natural motion, steady camera, one continuous shot.
 
 ## Made with Ester
 
@@ -56,7 +37,7 @@ Three flavors in ten beats. Ester cut the product shots to the music, reframed t
 | [![Play Whiteout, an orange and blue snowboarding film.](media/whiteout.webp)](https://esterhq.com/media/whiteout.mp4) | [![Play Coast Run, a monochrome car chase on a suspension bridge.](media/coast-run.webp)](https://esterhq.com/media/coast-run.mp4) |
 | A screen print treatment ties six shots together, from the rail slide to the spray of snow on the last turn. | A single black-and-white grade carries through the wheel close-up, the overhead pass, and the final wide shot. |
 
-Select ZEST, Whiteout, or Coast Run to watch with sound. [Film credits and licenses](https://esterhq.com/third-party-notices.txt)
+Select a film to play the full export with sound. [Film credits and licenses](https://esterhq.com/third-party-notices.txt)
 
 ## From footage to final cut
 
