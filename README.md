@@ -15,7 +15,7 @@
 
 <p align="center"><strong>Your models. Your machine. Your studio.</strong></p>
 
-<p align="center">Coming soon.</p>
+<p align="center">Coming soon. <strong>⭐ Star Ester on GitHub</strong> to find it again at launch.</p>
 
 <p align="center">
   <a href="https://esterhq.com/">Explore Ester</a> &nbsp; · &nbsp;
@@ -65,4 +65,4 @@ The films above play in a browser. You can watch them without installing anythin
 
 ---
 
-**Coming soon.** This repository is an announcement and film showcase. Star it to find Ester again at launch. The app is still in development.
+**Coming soon.** This repository is an announcement and film showcase. The app is still in development.
