@@ -11,10 +11,69 @@
 
 <p align="center">
   <a href="https://esterhq.com/"><strong>Explore Ester ↗</strong></a> &nbsp; · &nbsp;
+  <a href="#one-pulse">One Pulse</a> &nbsp; · &nbsp;
   <a href="#made-with-ester">Films</a> &nbsp; · &nbsp;
   <a href="#from-footage-to-final-cut">Workflow</a> &nbsp; · &nbsp;
   <a href="#mac-requirements">Mac requirements</a>
 </p>
+
+## One Pulse
+
+**How does a jellyfish hunt while it swims?** Follow one pulse from the rim of a sea nettle’s bell to its trailing tentacles. Turn on sound for the narration.
+
+https://github.com/user-attachments/assets/2c77a496-6ffe-4180-9217-f134f77f7e9a
+
+We generated all five shots from text on a Mac and cut them together in Ester. Listen for the double beat as the camera moves in on the bell. At the end, the dark water between the tentacles gives way to a whole bloom of jellyfish.
+
+| Making *One Pulse* | 24 seconds · AI-generated short documentary |
+| --- | --- |
+| Video model | FastWan 2.2 TI2V 5B (Q8) |
+| Hardware | MacBook Pro · Apple M5 Pro · 18-core CPU · 20-core GPU · 24 GB unified memory |
+| Local generation time | **4 min 49 s** total for the five shots, excluding narration, editing and export |
+| Picture | Five 5-second clips at 768 × 432, 16 fps · retimed and scaled to 1280 × 720, 24 fps |
+| Sound | Kokoro narration · original score *Undercurrent* · sound effects synthesized in Ester |
+
+<details>
+<summary><strong>See the five prompts and generation times</strong></summary>
+
+**00:00.00 · The ascent** &nbsp; 66.1 s to generate
+
+> A wide shot in a blue ocean abyss. A small golden amber sea nettle jellyfish slowly rises from the lower left into a soft shaft of sunlight, suspended in a vast expanse of dark navy water. Its round translucent amber bell contracts and relaxes. Fine long tentacles trail in the current. A few particles drift, catching the light. The jellyfish occupies a quarter of the frame. Cinematic underwater nature photography, locked camera, one continuous shot.
+
+**00:04.50 · The bell** &nbsp; 57.6 s to generate
+
+> Extreme macro underwater nature documentary. A close side view of the curved edge of a golden sea nettle jellyfish bell. Delicate orange radial lines and milky translucent tissue, sharply focused against deep blue water. The scalloped rim folds inward as the bell squeezes then unfurls as it relaxes. The translucent dome fills the upper frame. Golden ruffled arms hang underneath. Rich cinematic side light. A steady, uninterrupted shot.
+
+**00:08.25 · The stroke** &nbsp; 46.0 s to generate
+
+> Underwater wildlife documentary. A single luminous amber jellyfish swims upward through deep midnight blue water. Its translucent bell contracts and opens in strong rhythmic pulses, propelling it diagonally toward the upper right. Long delicate golden tentacles stream behind and curl in the current. Tiny suspended particles drift past. Sunbeams from above catch the rippled edges of the bell. Medium close-up, side view, graceful natural motion, steady camera, one continuous shot.
+
+**00:13.50 · The tentacles** &nbsp; 57.4 s to generate
+
+> Underwater wildlife macro cinematography, looking up from below a glowing amber jellyfish swimming toward the surface. The camera slowly tracks through long delicate waving orange tentacles as they drift past the lens. A translucent orange bell near the top left, long golden filaments and frilled arms undulate in a slow current, deep midnight blue water, floating specks of plankton glint in soft light. Smooth motion, a single shot.
+
+**00:18.75 · The bloom** &nbsp; 62.0 s to generate
+
+> Wide underwater natural history film. A bloom of luminous golden sea nettle jellyfish drifting in a vast dark blue ocean. Each jellyfish has a translucent amber dome and delicate long tentacles. One drifts slowly up past the left of the camera. Many smaller jellyfish recede into the distant blue water. Soft shafts of sunlight filter from the surface above. Gentle steady forward camera drift, cinematic depth, a single continuous shot.
+
+</details>
+
+<details>
+<summary><strong>Read the narration</strong></summary>
+
+Watch the edge of this jellyfish.
+
+As the bell contracts, it pushes water back, and the jellyfish moves forward.
+
+Now follow the water.
+
+The current sweeps tiny animals into a curtain of stinging tentacles.
+
+For a sea nettle, every swimming stroke is also a hunt.
+
+Learn more about [sea nettles](https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/sea-nettle) and [how their swimming currents carry prey](https://dornsife.usc.edu/heidelberg/wp-content/uploads/sites/282/2023/12/1997_Ford_et_al_Chrysaorrha.pdf#page=5).
+
+</details>
 
 ## Made with Ester
 
