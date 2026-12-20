@@ -7,8 +7,15 @@
   </a>
 </p>
 
-<p align="center"><strong>Coming soon for Mac</strong></p>
-<p align="center">Describe an edit in plain language, compare it with the original, and export the finished video on your Mac.</p>
+<p align="center"><strong>Meet Ester.</strong></p>
+
+<p align="center">Think Ollama, but for video.</p>
+
+<p align="center">Download video models from Hugging Face. Run them locally on your Mac. Bring your own AI agent.</p>
+
+<p align="center"><strong>Your models. Your machine. Your studio.</strong></p>
+
+<p align="center">Coming soon.</p>
 
 <p align="center">
   <a href="https://esterhq.com/">Explore Ester</a> &nbsp; · &nbsp;
