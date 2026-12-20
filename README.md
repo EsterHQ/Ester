@@ -1,23 +1,28 @@
-[![Ester — Your local video studio for Mac. A rider in midair over the timeline from Whiteout.](media/hero-art.jpg)](https://esterhq.com/)
-
-<h2 align="center">Think Ollama, but for video.</h2>
-
 <p align="center">
-  Run models from Hugging Face on your Mac. Bring your own AI agent.<br>
-  Describe the edit you want, preview the cut, and fine-tune it on the timeline.
+  <a href="https://esterhq.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="media/ivory.png">
+      <img src="media/ink.png" width="258" alt="Ester">
+    </picture>
+  </a>
+</p>
+<p align="center">The local AI video studio for Mac.</p>
+<p align="center">
+  <a href="https://esterhq.com/"><img alt="Coming soon" src="https://img.shields.io/badge/status-coming%20soon-e88641?style=flat-square"></a>
+  <a href="#mac-requirements"><img alt="macOS · Apple silicon" src="https://img.shields.io/badge/macOS-Apple%20silicon-222222?style=flat-square"></a>
+  <a href="https://github.com/EsterHQ/Ester/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/EsterHQ/Ester?style=flat-square&amp;label=stars&amp;color=222222"></a>
 </p>
 
-<p align="center"><strong>Coming soon. &nbsp; ⭐ Star Ester on GitHub</strong> to find it again at launch.</p>
-
 <p align="center">
-  <a href="https://esterhq.com/"><strong>Explore Ester ↗</strong></a> &nbsp; · &nbsp;
-  <a href="#one-pulse">One Pulse</a> &nbsp; · &nbsp;
-  <a href="#made-with-ester">Films</a> &nbsp; · &nbsp;
-  <a href="#from-footage-to-final-cut">Workflow</a> &nbsp; · &nbsp;
-  <a href="#mac-requirements">Mac requirements</a>
+  <a href="https://esterhq.com/">Website</a> |
+  <a href="#one-pulse">One Pulse</a> |
+  <a href="#made-with-ester">Films</a> |
+  <a href="#from-footage-to-final-cut">Workflow</a> |
+  <a href="#mac-requirements">Requirements</a>
 </p>
+<p align="center">⭐ <strong>Star Ester on GitHub</strong> to find it again at launch.</p>
 
-## One Pulse
+### One Pulse
 
 **How does a jellyfish hunt while it swims?** Follow one pulse from the rim of a sea nettle’s bell to its trailing tentacles. Turn on sound for the narration.
 
@@ -75,7 +80,7 @@ Learn more about [sea nettles](https://www.montereybayaquarium.org/animals-the-o
 
 </details>
 
-## Made with Ester
+### Made with Ester
 
 Three short films edited from existing footage. Select a poster to play the full cut with sound.
 
@@ -93,7 +98,9 @@ Three short films edited from existing footage. Select a poster to play the full
 
 [Film credits and licenses ↗](https://esterhq.com/third-party-notices.txt)
 
-## From footage to final cut
+### From footage to final cut
+
+Run models from Hugging Face on your Mac. Bring your own AI agent, describe the edit in plain language, and review the proposed cut on the timeline.
 
 > Make a five-second vertical ad. Open with the grapefruit can, cut to the beat, and hold the last shot for a second.
 
@@ -103,7 +110,7 @@ Three short films edited from existing footage. Select a poster to play the full
 
 **03 &nbsp; Finish on your Mac.** Nudge a caption, adjust the crop, or trim the last few frames. Export an MP4 and keep the project for the next revision.
 
-## Mac requirements
+### Mac requirements
 
 Ester is in development. This repository is a preview. The app and source code are not available here.
 
@@ -118,15 +125,3 @@ Ester is in development. This repository is a preview. The app and source code a
 These targets may change before release.
 
 </details>
-
----
-
-<p align="center">
-  <a href="https://esterhq.com/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="media/ivory.png">
-      <img src="media/ink.png" width="116" alt="Ester">
-    </picture>
-  </a>
-</p>
-<p align="center"><strong>Your models. Your machine. Your studio.</strong></p>
