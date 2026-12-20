@@ -1,68 +1,73 @@
+[![Ester — Your local video studio for Mac. A rider in midair over the timeline from Whiteout.](media/hero-art.jpg)](https://esterhq.com/)
+
+<h2 align="center">Think Ollama, but for video.</h2>
+
 <p align="center">
-  <a href="https://esterhq.com/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="media/ivory.png">
-      <img src="media/ink.png" width="244" alt="Ester">
-    </picture>
-  </a>
+  Run models from Hugging Face on your Mac. Bring your own AI agent.<br>
+  Describe the edit you want, preview the cut, and fine-tune it on the timeline.
 </p>
 
-<p align="center"><strong>Meet Ester.</strong></p>
-
-<p align="center">Think Ollama, but for video.</p>
-
-<p align="center">Download video models from Hugging Face. Run them locally on your Mac. Bring your own AI agent.</p>
-
-<p align="center"><strong>Your models. Your machine. Your studio.</strong></p>
-
-<p align="center">Coming soon. <strong>⭐ Star Ester on GitHub</strong> to find it again at launch.</p>
+<p align="center"><strong>Coming soon. &nbsp; ⭐ Star Ester on GitHub</strong> to find it again at launch.</p>
 
 <p align="center">
-  <a href="https://esterhq.com/">Explore Ester</a> &nbsp; · &nbsp;
+  <a href="https://esterhq.com/"><strong>Explore Ester ↗</strong></a> &nbsp; · &nbsp;
   <a href="#made-with-ester">Films</a> &nbsp; · &nbsp;
   <a href="#from-footage-to-final-cut">Workflow</a> &nbsp; · &nbsp;
-  <a href="#mac-requirements">Requirements</a>
+  <a href="#mac-requirements">Mac requirements</a>
 </p>
 
 ## Made with Ester
 
-[![Play Pink Goes Pop. Three frames from the ZEST spot show blood orange, pink grapefruit and electric lime.](media/zest.png)](https://esterhq.com/media/zest.mp4)
+Three short films edited from existing footage. Select a poster to play the full cut with sound.
 
-**[▶ ZEST · Pink Goes Pop](https://esterhq.com/media/zest.mp4)** &nbsp; 00:05 · Portrait
+[![Play ZEST, a five-second vertical ad for three citrus sodas.](media/zest-art.jpg)](https://esterhq.com/media/zest.mp4)
 
-Three flavors in ten beats. Ester cut the product shots to the music, reframed them for a vertical screen, and timed the captions to each reveal.
+**Three flavors in ten beats.** Each cut lands on the music. The opening caption builds one word at a time.
 
-| [▶ Whiteout · 00:11](https://esterhq.com/media/whiteout.mp4) | [▶ Coast Run · 00:10](https://esterhq.com/media/coast-run.mp4) |
-| --- | --- |
-| [![Play Whiteout, an orange and blue snowboarding film.](media/whiteout.webp)](https://esterhq.com/media/whiteout.mp4) | [![Play Coast Run, a monochrome car chase on a suspension bridge.](media/coast-run.webp)](https://esterhq.com/media/coast-run.mp4) |
-| A screen print treatment ties six shots together, from the rail slide to the spray of snow on the last turn. | A single black-and-white grade carries through the wheel close-up, the overhead pass, and the final wide shot. |
+[![Play Whiteout, an eleven-second snowboarding film in orange and blue.](media/whiteout-art.jpg)](https://esterhq.com/media/whiteout.mp4)
 
-Select a film to play the full export with sound. [Film credits and licenses](https://esterhq.com/third-party-notices.txt)
+**Six shots, one palette.** A screen print treatment carries the orange sky and deep blue shadows from the first jump to the final spray of snow.
+
+[![Play Coast Run, a ten-second car chase across a suspension bridge.](media/coast-art.jpg)](https://esterhq.com/media/coast-run.mp4)
+
+**Two cars in black and white.** Watch the reflections move across the bodywork as the camera cuts from wheel height to a bird’s-eye view.
+
+[Film credits and licenses ↗](https://esterhq.com/third-party-notices.txt)
 
 ## From footage to final cut
 
 > Make a five-second vertical ad. Open with the grapefruit can, cut to the beat, and hold the last shot for a second.
 
-1. **Bring in your footage.** Add the clips or photos you want to use. For an ad like ZEST, start with a product close-up, a wider shot, and a final frame for the name.
-2. **Describe the cut.** Give Ester a duration, a format, and a shot to lead with. For an interview, you might ask for a vertical cut with long pauses removed and captions added.
-3. **Review the proposal.** Compare the edit with the original. Check the first frame, listen to the cut points, and compare the crop as the subject moves.
-4. **Choose a take.** Keep the shots you like and try another opening. Apply the edit when it works, or discard it and try again.
-5. **Fine-tune the timeline.** Trim a shot, adjust the framing, move a caption, or change the music level. Play the sequence through once more.
-6. **Export locally.** Render the selected cut as an MP4 on your Mac. Keep the project and original footage together for the next revision.
+**01 &nbsp; Bring your footage.** Start with the product shots and a music track. Describe the format, the timing and the moment you want to open on.
+
+**02 &nbsp; Review the cut.** Play the proposed edit beside the original. Try a different opening or keep the take you like.
+
+**03 &nbsp; Finish on your Mac.** Nudge a caption, adjust the crop, or trim the last few frames. Export an MP4 and keep the project for the next revision.
 
 ## Mac requirements
 
-These are the current targets for the app. Final requirements may change before launch.
+Ester is in development. This repository is a preview. The app and source code are not available here.
 
-| Component | Target |
-| --- | --- |
-| Operating system | macOS 13 Ventura or later |
-| Processor | Apple silicon. Intel compatibility is unconfirmed. |
-| Runtime | Python 3.9 or later |
-| Storage | Space for your footage and exports. Some optional features need additional downloads. |
+<details>
+<summary><strong>View target specifications</strong></summary>
 
-The films above play in a browser. You can watch them without installing anything.
+- **Mac** with Apple silicon. Intel compatibility is unconfirmed.
+- **macOS** 13 Ventura or later.
+- **Python** 3.9 or later.
+- **Storage** for your footage, exports and any models you choose to download.
+
+These targets may change before release.
+
+</details>
 
 ---
 
-**Coming soon.** This repository is an announcement and film showcase. The app is still in development.
+<p align="center">
+  <a href="https://esterhq.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="media/ivory.png">
+      <img src="media/ink.png" width="116" alt="Ester">
+    </picture>
+  </a>
+</p>
+<p align="center"><strong>Your models. Your machine. Your studio.</strong></p>
