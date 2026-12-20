@@ -24,19 +24,34 @@
 
 ### One Pulse
 
-**How does a jellyfish hunt while it swims?** Follow one pulse from the rim of a sea nettle’s bell to its trailing tentacles. Turn on sound for the narration.
+<table>
+<tr>
+<td width="61%" valign="middle">
 
-https://github.com/user-attachments/assets/2c77a496-6ffe-4180-9217-f134f77f7e9a
+https://github.com/user-attachments/assets/b7396ae6-4ce6-4bf4-a959-454876b8d034
 
-We generated all five shots from text on a Mac and cut them together in Ester. Listen for the double beat as the camera moves in on the bell. At the end, the dark water between the tentacles gives way to a whole bloom of jellyfish.
+</td>
+<td width="39%" valign="middle">
 
-| Making *One Pulse* | 24 seconds · AI-generated short documentary |
+**How does a jellyfish hunt while it swims?**
+
+Follow one pulse from the rim of a sea nettle’s bell to its trailing tentacles. Turn on sound to hear the narration and the double beat as the camera moves in.
+
+*24 seconds · AI-generated documentary*
+
+</td>
+</tr>
+</table>
+
+We generated all five shots from text on a Mac. In Ester, we smoothed the motion of each shot before slowing it down, then cut the sequence to the narration.
+
+| Making *One Pulse* | Production details |
 | --- | --- |
 | Video model | FastWan 2.2 TI2V 5B (Q8) |
 | Hardware | MacBook Pro · Apple M5 Pro · 18-core CPU · 20-core GPU · 24 GB unified memory |
-| Local generation time | **4 min 49 s** total for the five shots, excluding narration, editing and export |
-| Picture | Five 5-second clips at 768 × 432, 16 fps · retimed and scaled to 1280 × 720, 24 fps |
-| Sound | Kokoro narration · original score *Undercurrent* · sound effects synthesized in Ester |
+| Local generation time | **4 min 49 s** for the five shots, excluding smoothing, narration, editing and export |
+| Picture | 768 × 432 at 16 fps · motion interpolated to 45 fps · played at ⅔ speed and exported at 1280 × 720, 30 fps |
+| Sound | Qwen3-TTS narration · original score *Undercurrent* · sound effects synthesized in Ester |
 
 <details>
 <summary><strong>See the five prompts and generation times</strong></summary>
@@ -49,7 +64,7 @@ We generated all five shots from text on a Mac and cut them together in Ester. L
 
 > Extreme macro underwater nature documentary. A close side view of the curved edge of a golden sea nettle jellyfish bell. Delicate orange radial lines and milky translucent tissue, sharply focused against deep blue water. The scalloped rim folds inward as the bell squeezes then unfurls as it relaxes. The translucent dome fills the upper frame. Golden ruffled arms hang underneath. Rich cinematic side light. A steady, uninterrupted shot.
 
-**00:08.25 · The stroke** &nbsp; 46.0 s to generate
+**00:08.23 · The stroke** &nbsp; 46.0 s to generate
 
 > Underwater wildlife documentary. A single luminous amber jellyfish swims upward through deep midnight blue water. Its translucent bell contracts and opens in strong rhythmic pulses, propelling it diagonally toward the upper right. Long delicate golden tentacles stream behind and curl in the current. Tiny suspended particles drift past. Sunbeams from above catch the rippled edges of the bell. Medium close-up, side view, graceful natural motion, steady camera, one continuous shot.
 
@@ -57,7 +72,7 @@ We generated all five shots from text on a Mac and cut them together in Ester. L
 
 > Underwater wildlife macro cinematography, looking up from below a glowing amber jellyfish swimming toward the surface. The camera slowly tracks through long delicate waving orange tentacles as they drift past the lens. A translucent orange bell near the top left, long golden filaments and frilled arms undulate in a slow current, deep midnight blue water, floating specks of plankton glint in soft light. Smooth motion, a single shot.
 
-**00:18.75 · The bloom** &nbsp; 62.0 s to generate
+**00:18.73 · The bloom** &nbsp; 62.0 s to generate
 
 > Wide underwater natural history film. A bloom of luminous golden sea nettle jellyfish drifting in a vast dark blue ocean. Each jellyfish has a translucent amber dome and delicate long tentacles. One drifts slowly up past the left of the camera. Many smaller jellyfish recede into the distant blue water. Soft shafts of sunlight filter from the surface above. Gentle steady forward camera drift, cinematic depth, a single continuous shot.
 
@@ -66,13 +81,13 @@ We generated all five shots from text on a Mac and cut them together in Ester. L
 <details>
 <summary><strong>Read the narration</strong></summary>
 
-Watch the edge of this jellyfish.
+See that ripple along the edge?
 
-As the bell contracts, it pushes water back, and the jellyfish moves forward.
+Each time the bell contracts, it pushes water back, and the jellyfish glides forward.
 
-Now follow the water.
+But watch where that water goes.
 
-The current sweeps tiny animals into a curtain of stinging tentacles.
+It carries tiny animals right into a curtain of stinging tentacles.
 
 For a sea nettle, every swimming stroke is also a hunt.
 
@@ -82,19 +97,38 @@ Learn more about [sea nettles](https://www.montereybayaquarium.org/animals-the-o
 
 ### Made with Ester
 
-Three short films edited from existing footage. Select a poster to play the full cut with sound.
+Three edits from existing footage. Press play on any film to watch it here.
 
-[![Play ZEST, a five-second vertical ad for three citrus sodas.](media/zest-art.jpg)](https://esterhq.com/media/zest.mp4)
+<table>
+<tr>
+<td width="63%" valign="top">
 
-**Three flavors in ten beats.** Each cut lands on the music. The opening caption builds one word at a time.
+https://github.com/user-attachments/assets/0bcb4acf-8ecd-45c4-9f22-387b3c28c99f
 
-[![Play Whiteout, an eleven-second snowboarding film in orange and blue.](media/whiteout-art.jpg)](https://esterhq.com/media/whiteout.mp4)
+**Whiteout · 11 s**<br>
+A screen print effect carries the orange sky and deep blue shadows across six shots.
 
-**Six shots, one palette.** A screen print treatment carries the orange sky and deep blue shadows from the first jump to the final spray of snow.
+</td>
+<td width="37%" valign="top" rowspan="2">
 
-[![Play Coast Run, a ten-second car chase across a suspension bridge.](media/coast-art.jpg)](https://esterhq.com/media/coast-run.mp4)
+https://github.com/user-attachments/assets/024b0aaa-4761-4498-9ab2-eee25ff52e70
 
-**Two cars in black and white.** Watch the reflections move across the bodywork as the camera cuts from wheel height to a bird’s-eye view.
+**ZEST · 5 s**<br>
+Three flavors in ten beats. Each cut lands on the music as the opening caption builds one word at a time.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+https://github.com/user-attachments/assets/ef3e4ffc-7b3e-4654-9656-a317a185ee2b
+
+**Coast Run · 10 s**<br>
+Watch the reflections move across the cars as the camera cuts from wheel height to a bird’s-eye view.
+
+</td>
+</tr>
+</table>
 
 [Film credits and licenses ↗](https://esterhq.com/third-party-notices.txt)
 
