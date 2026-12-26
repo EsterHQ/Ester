@@ -134,7 +134,7 @@ Watch the reflections move across the cars as the camera cuts from wheel height 
 
 ### From footage to final cut
 
-Run models from Hugging Face on your Mac. Bring your own AI agent, describe the edit in plain language, and review the proposed cut on the timeline.
+Download models and run them on your Mac. Bring your own AI agent, describe the edit in plain language, and review the proposed cut on the timeline.
 
 > Make a five-second vertical ad. Open with the grapefruit can, cut to the beat, and hold the last shot for a second.
 
@@ -152,7 +152,7 @@ Ester is in development. This repository is a preview. The app and source code a
 <summary><strong>View target specifications</strong></summary>
 
 - **Mac** with Apple silicon. Intel compatibility is unconfirmed.
-- **macOS** 13 Ventura or later.
+- **macOS** 13 Ventura or later. Making new clips with a video model needs macOS 26.
 - **Python** 3.9 or later.
 - **Storage** for your footage, exports and any models you choose to download.
 
